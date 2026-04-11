@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>To-Do Pro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>Efficientify</h1>
+
+  <div class="input-section">
+    <input id="taskInput" placeholder="Nueva tarea...">
+
+    <select id="priority">
+      <option value="Baja">Baja</option>
+      <option value="Media">Media</option>
+      <option value="Alta">Alta</option>
+    </select>
+
+    <input type="date" id="dueDate">
+
+    <button onclick="addTask()">Agregar</button>
+  </div>
+
+  <div class="filters">
+    <button onclick="setFilter('all')">Todas</button>
+    <button onclick="setFilter('pending')">Pendientes</button>
+    <button onclick="setFilter('completed')">Completadas</button>
+  </div>
+
+  <ul id="taskList"></ul>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
